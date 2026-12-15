@@ -38,6 +38,7 @@ CONF_ERROR_PIN = "error_pin"
 CONF_AUTO_PIN = "auto_pin"
 CONF_PLUS_PIN = "plus_pin"
 CONF_MINUS_PIN = "minus_pin"
+CONF_HOLD_STATE = "hold_state"
 
 
 def _panel_input_pin(number):
@@ -45,6 +46,7 @@ def _panel_input_pin(number):
         CONF_NUMBER: number,
         CONF_MODE: {CONF_INPUT: True, CONF_PULLUP: True},
         CONF_INVERTED: True,
+        CONF_HOLD_STATE: False,
     }
 
 
@@ -53,6 +55,7 @@ def _panel_button_pin(number):
         CONF_NUMBER: number,
         CONF_MODE: {CONF_INPUT: True, CONF_OUTPUT: True, CONF_OPEN_DRAIN: True},
         CONF_INVERTED: True,
+        CONF_HOLD_STATE: False,
     }
 
 
